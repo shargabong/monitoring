@@ -1,6 +1,46 @@
 {
   "history": [
     {
+      "time": "2026-12-27T00:28:08.745Z",
+      "checks": [
+        {
+          "id": "github",
+          "ok": true,
+          "status": 200,
+          "ms": 141,
+          "error": ""
+        },
+        {
+          "id": "mdn",
+          "ok": true,
+          "status": 200,
+          "ms": 118,
+          "error": ""
+        },
+        {
+          "id": "node",
+          "ok": true,
+          "status": 200,
+          "ms": 276,
+          "error": ""
+        },
+        {
+          "id": "vite",
+          "ok": true,
+          "status": 200,
+          "ms": 172,
+          "error": ""
+        },
+        {
+          "id": "wikipedia",
+          "ok": true,
+          "status": 200,
+          "ms": 92,
+          "error": ""
+        }
+      ]
+    },
+    {
       "time": "2026-12-26T00:59:40.072Z",
       "checks": [
         {
@@ -1156,46 +1196,6 @@
           "ok": true,
           "status": 200,
           "ms": 11,
-          "error": ""
-        }
-      ]
-    },
-    {
-      "time": "2026-11-27T03:33:50.229Z",
-      "checks": [
-        {
-          "id": "github",
-          "ok": true,
-          "status": 200,
-          "ms": 196,
-          "error": ""
-        },
-        {
-          "id": "mdn",
-          "ok": true,
-          "status": 200,
-          "ms": 109,
-          "error": ""
-        },
-        {
-          "id": "node",
-          "ok": true,
-          "status": 200,
-          "ms": 118,
-          "error": ""
-        },
-        {
-          "id": "vite",
-          "ok": true,
-          "status": 200,
-          "ms": 143,
-          "error": ""
-        },
-        {
-          "id": "wikipedia",
-          "ok": true,
-          "status": 200,
-          "ms": 76,
           "error": ""
         }
       ]
